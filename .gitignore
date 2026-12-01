@@ -1,0 +1,10 @@
+# Compiled Fortran executables
+verlet/verlet-2/verlet-2
+verlet/verlet-lj/neon_verlet
+
+# Generated simulation output
+verlet/verlet-lj/trajectory.xyz
+
+# Fortran module files
+*.mod
+*.smod
