@@ -1,5 +1,5 @@
 ! Run the program using:
-! gfortran -Wall -Wextra -fcheck=all velocity_verlet.f95 -o velocity_verlet
+! gfortran -Wall -Wextra -fcheck=all velocity_verlet_1.f95 -o velocity_verlet1
 ! ./velocity_verlet
 PROGRAM velocity_verlet_1
 
